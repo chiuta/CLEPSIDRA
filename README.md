@@ -97,7 +97,7 @@ Download `index.html` and open it in a browser; it works completely without inte
 
 ## License
 
-MIT License — see the `LICENSE` file.
+Apache License 2.0 — see the `LICENSE` file.
 
 ## Author
 

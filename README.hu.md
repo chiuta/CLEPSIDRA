@@ -93,7 +93,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg böngészőben; internet nélk�
 
 ## Licenc
 
-MIT licenc — lásd a `LICENSE` fájlt.
+Apache-2.0 licenc — lásd a `LICENSE` fájlt.
 
 ## Szerző
 

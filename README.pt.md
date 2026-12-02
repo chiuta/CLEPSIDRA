@@ -93,7 +93,7 @@ Descarregue `index.html` e abra-o no navegador; funciona totalmente sem internet
 
 ## Licença
 
-Licença MIT — ver o ficheiro `LICENSE`.
+Licença Apache-2.0 — ver o ficheiro `LICENSE`.
 
 ## Autor
 

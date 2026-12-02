@@ -99,7 +99,7 @@ Descarcă `index.html` și deschide-l în browser; funcționează complet fără
 
 ## Licență
 
-Licență MIT — vezi fișierul `LICENSE`.
+Licență Apache-2.0 — vezi fișierul `LICENSE`.
 
 ## Autor
 

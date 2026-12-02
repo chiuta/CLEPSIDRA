@@ -93,7 +93,7 @@ Descarga `index.html` y ábrelo en un navegador; funciona por completo sin inter
 
 ## Licencia
 
-Licencia MIT — véase el archivo `LICENSE`.
+Licencia Apache-2.0 — véase el archivo `LICENSE`.
 
 ## Autor
 

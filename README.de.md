@@ -93,7 +93,7 @@ Lade `index.html` herunter und öffne sie im Browser; sie funktioniert vollstän
 
 ## Lizenz
 
-MIT-Lizenz — siehe Datei `LICENSE`.
+Apache-2.0-Lizenz — siehe Datei `LICENSE`.
 
 ## Autor
 
