@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clepsidra.chiuta.ro/sitemap.xml
