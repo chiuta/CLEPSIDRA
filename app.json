@@ -26,8 +26,8 @@
     "clepsidra.run",
     "clepsidra.schedule"
   ],
-  "sizeBytes": 927057,
-  "sha256": "bbeead46e7671651f7b90ee06c06b10410c946b12a605048131cc196ec549c23",
+  "sizeBytes": 928658,
+  "sha256": "9b727f600d3d48413655286bcd82ee49b74ba9a12aa8189d2a9923a922df96bf",
   "csp": {
     "present": true,
     "directives": {
