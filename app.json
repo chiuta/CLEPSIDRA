@@ -26,13 +26,13 @@
     "clepsidra.run",
     "clepsidra.schedule"
   ],
-  "sizeBytes": 929993,
-  "sha256": "aa05266e1e573ed0aab1cd347eaf19558f325d52f25c796733adac2bab2717c1",
+  "sizeBytes": 932431,
+  "sha256": "82ec182433e4584c6ee160caac0710d53fbcc20b958a6b088c9c5c83946bf3df",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×11",
+      "script-src": "sha256×12",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "base-uri": "'none'",
