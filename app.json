@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "clepsidra",
   "name": "Clepsidra — ceas invers",
-  "version": "2.2.5",
-  "updated": "2026-12-13",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "Un ceas cu timpul rămas din zi și săptămână, alarmă și cronometre inverse pentru somn, muncă, mese și timp liber — cu programe separate pentru zilele lucrătoare și weekend.",
   "egress": [],
   "permissions": [
@@ -26,8 +26,8 @@
     "clepsidra.run",
     "clepsidra.schedule"
   ],
-  "sizeBytes": 937425,
-  "sha256": "c5d4ff7b4e3cbd45ee8edda2331d0a9c5fcbe403bbccacb0950b9adc72552917",
+  "sizeBytes": 938104,
+  "sha256": "91cc4726252d609c60fa331f933d5078e67512c9bc9829b666fcd6636b47c2bc",
   "csp": {
     "present": true,
     "directives": {
